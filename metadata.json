@@ -1,0 +1,5 @@
+{
+  "name": "Jawala Analytics Dashboard",
+  "description": "A standalone analytics dashboard to visualize user engagement, traffic, and business interaction data for the Jawala Business Directory. Built with React, TypeScript, and Tailwind CSS.",
+  "requestFramePermissions": []
+}
